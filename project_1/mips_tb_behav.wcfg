@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="mips_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="mips_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="26" />
+   <wvobject db_ref_id="1" fp_name="/mips_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_relationcheck/stall" type="logic">
+      <obj_property name="ElementShortName">stall</obj_property>
+      <obj_property name="ObjectShortName">stall</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_PC/PC" type="array">
+      <obj_property name="ElementShortName">PC[29:0]</obj_property>
+      <obj_property name="ObjectShortName">PC[29:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_IF_ID/im_dout_ID" type="array">
+      <obj_property name="ElementShortName">im_dout_ID[31:0]</obj_property>
+      <obj_property name="ObjectShortName">im_dout_ID[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[2]" type="array">
+      <obj_property name="ElementShortName">[2][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[2][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[3]" type="array">
+      <obj_property name="ElementShortName">[3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[3][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[4]" type="array">
+      <obj_property name="ElementShortName">[4][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[4][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[5]" type="array">
+      <obj_property name="ElementShortName">[5][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[5][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[6]" type="array">
+      <obj_property name="ElementShortName">[6][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[6][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[29]" type="array">
+      <obj_property name="ElementShortName">[29][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[29][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[0]" type="array">
+      <obj_property name="ElementShortName">[0][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[0][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[1]" type="array">
+      <obj_property name="ElementShortName">[1][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[1][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[2]" type="array">
+      <obj_property name="ElementShortName">[2][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[2][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[3]" type="array">
+      <obj_property name="ElementShortName">[3][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[3][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[4]" type="array">
+      <obj_property name="ElementShortName">[4][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[4][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[5]" type="array">
+      <obj_property name="ElementShortName">[5][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[5][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[6]" type="array">
+      <obj_property name="ElementShortName">[6][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[6][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[7]" type="array">
+      <obj_property name="ElementShortName">[7][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[7][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[16]" type="array">
+      <obj_property name="ElementShortName">[16][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[16][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[17]" type="array">
+      <obj_property name="ElementShortName">[17][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[17][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[18]" type="array">
+      <obj_property name="ElementShortName">[18][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[18][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_DM/dmem[19]" type="array">
+      <obj_property name="ElementShortName">[19][7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem[19][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[8]" type="array">
+      <obj_property name="ElementShortName">[8][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[8][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[9]" type="array">
+      <obj_property name="ElementShortName">[9][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[9][31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/mips_tb/U_MIPS/U_RF/rf[10]" type="array">
+      <obj_property name="ElementShortName">[10][31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf[10][31:0]</obj_property>
+   </wvobject>
+</wave_config>

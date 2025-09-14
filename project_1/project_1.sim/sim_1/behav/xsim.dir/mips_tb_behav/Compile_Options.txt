@@ -1,0 +1,1 @@
+-wto "b3062d27469b48179216ff1c24fcc318" --debug "typical" --relax -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "mips_tb_behav" "xil_defaultlib.mips_tb" "xil_defaultlib.glbl" -log "elaborate.log" 

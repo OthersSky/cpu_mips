@@ -1,0 +1,120 @@
+Vivado Simulator 2014.4
+Time resolution is 1 ps
+PCWR = 0x00000001
+PC = 0x00000000, IM = 0x341d000c,IM_id = 0x00000000
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000001,beanch= 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00000000
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+result_write = 0x00000000
+MEM_WB.dm_dout_WB = 0x00000000
+PC = 0x00000001, IM = 0x34021234,IM_id = 0x341d000c
+MEM_WB.dm_dout_WB = 0xxxxxxxxx
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000000,Db = 0x00000000
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000002,beanch= 0x00000000
+PC = 0x00000002, IM = 0x34033456,IM_id = 0x34021234
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x0000000c
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000006,result = 0x0000000c,Db = 0x00000000
+result = 0x0000000c,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x0000000c,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000003,beanch= 0x00000000
+PC = 0x00000003, IM = 0x00432020,IM_id = 0x34033456
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00001234
+result = 0x00001234,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00001234,MUX2_Dw = 0x00000000,result-mem = 0x0000000c,npc = 0x00000004,beanch= 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000006,result = 0x00001234,Db = 0x00000000
+PC = 0x00000004, IM = 0x00643022,IM_id = 0x00432020
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00003456
+result = 0x00003456,result-wb = 0x0000000c,MUX2_ALUsrc.y = 0x00003456,MUX2_Dw = 0x0000000c,result-mem = 0x00001234,npc = 0x00000005,beanch= 0x00000000
+result_write = 0x0000000c
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000006,result = 0x00003456,Db = 0x00000000
+PC = 0x00000005, IM = 0x0062402a,IM_id = 0x00643022
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00002020
+result = 0x0000468a,result-wb = 0x00001234,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00001234,result-mem = 0x00003456,npc = 0x00000006,beanch= 0x00000000
+result_write = 0x00001234
+alu-a = 0x00001234, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x0000468a,Db = 0x00000000
+PC = 0x00000006, IM = 0x0043482b,IM_id = 0x0062402a
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00003022
+result = 0xffffedcc,result-wb = 0x00003456,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00003456,result-mem = 0x0000468a,npc = 0x00000007,beanch= 0x00000000
+result_write = 0x00003456
+alu-a = 0x00003456, alu-b = 0x00000000,ALUctr = 0x00000001,result = 0xffffedcc,Db = 0x00001234
+PC = 0x00000007, IM = 0x00025103,IM_id = 0x0043482b
+Da_EX = 0x00000000, Db_EX = 0x00001234,Ext_imm32_EX = 0x0000402a
+result = 0x00000001,result-wb = 0x0000468a,MUX2_ALUsrc.y = 0x00001234,MUX2_Dw = 0x0000468a,result-mem = 0xffffedcc,npc = 0x00000008,beanch= 0x00000000
+result_write = 0x0000468a
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000007,result = 0x00000001,Db = 0x00003456
+PC = 0x00000008, IM = 0x0800000a,IM_id = 0x00025103
+Da_EX = 0x00001234, Db_EX = 0x00003456,Ext_imm32_EX = 0x0000482b
+result = 0x00000001,result-wb = 0xffffedcc,MUX2_ALUsrc.y = 0x00003456,MUX2_Dw = 0xffffedcc,result-mem = 0x00000001,npc = 0x00000009,beanch= 0x00000000
+result_write = 0xffffedcc
+alu-a = 0x00001234, alu-b = 0x00000000,ALUctr = 0x00000007,result = 0x00000001,Db = 0x00001234
+PC = 0x00000009, IM = 0x00643822,IM_id = 0x0800000a
+Da_EX = 0x00000000, Db_EX = 0x00001234,Ext_imm32_EX = 0x00005103
+result_write = 0x00000001
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000123,Db = 0x00000000
+result = 0x00000123,result-wb = 0x00000001,MUX2_ALUsrc.y = 0x00001234,MUX2_Dw = 0x00000001,result-mem = 0x00000001,npc = 0x0000000a,beanch= 0x00000000
+PC = 0x0000000a, IM = 0xac020000,IM_id = 0x00643822
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x0000000a
+result = 0x00000000,result-wb = 0x00000001,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000001,result-mem = 0x00000123,npc = 0x0000000a,beanch= 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x0000468a
+PC = 0x0000000a, IM = 0xac020000,IM_id = 0x00000000
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+result = 0x00000000,result-wb = 0x00000123,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000123,result-mem = 0x00000000,npc = 0x0000000b,beanch= 0x00000000
+result_write = 0x00000123
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00000000
+PC = 0x0000000b, IM = 0xac030004,IM_id = 0xac020000
+result_write = 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000000,Db = 0x00001234
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x0000000c,beanch= 0x00000000
+PC = 0x0000000c, IM = 0x8c050000,IM_id = 0xac030004
+Da_EX = 0x00000000, Db_EX = 0x00001234,Ext_imm32_EX = 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00003456
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x0000000d,beanch= 0x00000000
+PC = 0x0000000d, IM = 0xafa40004,IM_id = 0x8c050000
+Da_EX = 0x00000000, Db_EX = 0x00003456,Ext_imm32_EX = 0x00000004
+result = 0x00000004,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000004,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x0000000e,beanch= 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000000,result = 0x00000004,Db = 0x00000000
+PC = 0x0000000e, IM = 0x10450002,IM_id = 0xafa40004
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000004,npc = 0x0000000f,beanch= 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000001,ALUctr = 0x00000000,result = 0x00000000,Db = 0x0000468a
+PC = 0x0000000f, IM = 0x341d000c,IM_id = 0x10450002
+Da_EX = 0x0000000c, Db_EX = 0x0000468a,Ext_imm32_EX = 0x00000004
+result = 0x00000010,result-wb = 0x00000004,MUX2_ALUsrc.y = 0x00000004,MUX2_Dw = 0x00000004,result-mem = 0x00000000,npc = 0x00000010,beanch= 0x00000000
+result_write = 0x00000004
+alu-a = 0x0000000c, alu-b = 0x00000001,ALUctr = 0x00000000,result = 0x00000010,Db = 0x00000000
+PC = 0x00000010, IM = 0x8fa30004,IM_id = 0x341d000c
+Da_EX = 0x00001234, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000002
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00001234,result-mem = 0x00000010,npc = 0x00000012,beanch= 0x00000001
+result_write = 0x00000000
+MEM_WB.dm_dout_WB = 0x00001234
+alu-a = 0x00001234, alu-b = 0x00000000,ALUctr = 0x00000001,result = 0x00000000,Db = 0x0000000c
+PC = 0x00000012, IM = 0x1045fffe,IM_id = 0x00000000
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+result = 0x00000000,result-wb = 0x00000010,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000010,result-mem = 0x00000000,npc = 0x00000013,beanch= 0x00000000
+result_write = 0x00000010
+MEM_WB.dm_dout_WB = 0xxxxxxxxx
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00000000
+PC = 0x00000013, IM = 0xxxxxxxxx,IM_id = 0x1045fffe
+result_write = 0x00000000
+MEM_WB.dm_dout_WB = 0x00001234
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000000,Db = 0x00001234
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000014,beanch= 0x00000000
+PC = 0x00000014, IM = 0xxxxxxxxx,IM_id = 0xxxxxxxxx
+Da_EX = 0x00001234, Db_EX = 0x00001234,Ext_imm32_EX = 0xfffffffe
+alu-a = 0x00001234, alu-b = 0x00000000,ALUctr = 0x00000001,result = 0x00000000,Db = 0xxxxxxxxx
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00001234,MUX2_Dw = 0xX00000XX,result-mem = 0x00000000,npc = 0x00000012,beanch= 0x00000001
+PC = 0x00000012, IM = 0x1045fffe,IM_id = 0x00000000
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00000000
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000013,beanch= 0x00000000
+PC = 0x00000013, IM = 0xxxxxxxxx,IM_id = 0x1045fffe
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000000,Db = 0x00001234
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000014,beanch= 0x00000000
+PC = 0x00000014, IM = 0xxxxxxxxx,IM_id = 0xxxxxxxxx
+Da_EX = 0x00001234, Db_EX = 0x00001234,Ext_imm32_EX = 0xfffffffe
+alu-a = 0x00001234, alu-b = 0x00000000,ALUctr = 0x00000001,result = 0x00000000,Db = 0xxxxxxxxx
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00001234,MUX2_Dw = 0xX00000XX,result-mem = 0x00000000,npc = 0x00000012,beanch= 0x00000001
+PC = 0x00000012, IM = 0x1045fffe,IM_id = 0x00000000
+Da_EX = 0x00000000, Db_EX = 0x00000000,Ext_imm32_EX = 0x00000000
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000000,result = 0x00000000,Db = 0x00000000
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000013,beanch= 0x00000000
+PC = 0x00000013, IM = 0xxxxxxxxx,IM_id = 0x1045fffe
+alu-a = 0x00000000, alu-b = 0x00000000,ALUctr = 0x00000005,result = 0x00000000,Db = 0x00001234
+result = 0x00000000,result-wb = 0x00000000,MUX2_ALUsrc.y = 0x00000000,MUX2_Dw = 0x00000000,result-mem = 0x00000000,npc = 0x00000014,beanch= 0x00000000
